@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Eternal Winter · Manga de mechas y secretos</title>
+<meta name="claude:search" content="Web de The Eternal Winter, un manga original de mechas y misterio en San Petersburgo bajo una nevada interminable. Diseño oscuro y minimalista con portada visual, estadísticas, la historia de Nova, votación con corazones y contador para las versiones Libro y Manga, apartado de juegos (un RPG, un creador de mechas y un test), capítulos, equipo, Discord, formulario de ideas, buscador y nieve opcional.">
+<meta name="description" content="The Eternal Winter: un manga de mechas, secretos y una ciudad bajo un invierno interminable. Saldrá en 2 versiones: Libro y Manga.">
+<meta name="theme-color" content="#05070d">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{--bg:#05070d;--s1:rgba(255,255,255,.035);--s2:rgba(255,255,255,.07);--bd:rgba(255,255,255,.09);--bd2:rgba(255,255,255,.18);--tx:#f3f6fb;--mu:#8f9db3;--ice:#7dd3fc;--vio:#a78bfa;--rose:#fb7185;--red:#ff4d6a;--g:linear-gradient(120deg,#7dd3fc,#a78bfa 55%,#fb7185);--f:"Plus Jakarta Sans",system-ui,-apple-system,Arial,sans-serif;--pad:clamp(20px,5vw,56px);--sh:0 24px 60px -24px rgba(0,0,0,.7);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{color-scheme:dark;scroll-behavior:smooth;scroll-padding-top:calc(84px + env(safe-area-inset-top,0px));background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 17px/1.65 var(--f);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:59;background:rgba(5,7,13,.9)}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--ice);outline-offset:3px}
+h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.03em;line-height:1.08}
+h2{font-size:clamp(30px,4.6vw,52px);font-weight:800;letter-spacing:-.04em}
+h3{font-size:clamp(20px,2.4vw,24px)}
+.wrap{position:relative;max-width:1160px;margin:auto;padding:0 var(--pad)}
+section{padding:clamp(64px,9vw,112px) 0}
+.sh{max-width:700px;margin:0 auto 52px;text-align:center}
+.lead{margin:16px auto 0;max-width:56ch;color:var(--mu);font-size:clamp(16px,1.8vw,18px)}
+.g{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border:1px solid transparent;border-radius:99px;font:700 15px var(--f);cursor:pointer;transition:transform .35s cubic-bezier(.2,.9,.3,1.4),box-shadow .3s,background .3s}
+.btn.sm{min-height:40px;padding:0 18px;font-size:14px}
+.pri{background:var(--tx);color:#05070d;box-shadow:0 10px 30px -10px rgba(125,211,252,.5)}.pri:hover{box-shadow:0 14px 40px -10px rgba(125,211,252,.75)}
+.gl{background:var(--s2);border-color:var(--bd2);color:var(--tx)}.gl:hover{background:rgba(255,255,255,.11)}
+.card{position:relative;padding:28px;overflow:hidden;border:1px solid var(--bd);border-radius:24px;background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.02));box-shadow:var(--sh);transition:border-color .3s,transform .3s}
+.card:before{content:"";position:absolute;inset:0;background:radial-gradient(360px circle at var(--mx,50%) var(--my,0%),rgba(125,211,252,.13),transparent 45%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover{border-color:var(--bd2);transform:translateY(-3px)}.card:hover:before{opacity:1}
+.card>*{position:relative}
+.tag{display:inline-block;margin:0 0 14px;padding:4px 12px;border:1px solid rgba(125,211,252,.25);border-radius:99px;background:rgba(125,211,252,.1);color:var(--ice);font-weight:600;font-size:13px}
+.ico{display:grid;place-items:center;width:48px;height:48px;margin-bottom:18px;border:1px solid rgba(125,211,252,.25);border-radius:14px;background:linear-gradient(135deg,rgba(125,211,252,.2),rgba(167,139,250,.2));color:var(--ice)}
+svg.s{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.ico svg{width:24px;height:24px}
+#bar{position:fixed;top:0;left:0;right:0;height:3px;z-index:90;background:var(--g);transform-origin:0 50%;transform:scaleX(0)}
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40}
+/* cabecera */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:60;transition:transform .3s}
+header:before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(5,7,13,.55);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border-bottom:1px solid transparent;transition:background .3s,border-color .3s}
+header.sc:before{background:rgba(5,7,13,.82);border-bottom-color:var(--bd)}
+header.away{transform:translateY(-100%)}
+.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:72px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;letter-spacing:-.02em}
+.logo{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:var(--g);box-shadow:0 6px 20px -6px rgba(167,139,250,.6)}
+.nr{justify-self:end;display:flex;align-items:center;gap:8px}
+nav{position:relative;display:flex;padding:4px;border:1px solid var(--bd);border-radius:99px;background:var(--s1);font-weight:600;font-size:14px}
+nav a{position:relative;z-index:1;padding:8px 16px;border-radius:99px;color:var(--mu);transition:color .2s}
+nav a:hover,nav a[aria-current=true]{color:var(--tx)}
+#tab{position:absolute;left:0;top:4px;bottom:4px;width:0;border-radius:99px;background:var(--s2);box-shadow:inset 0 0 0 1px var(--bd2);opacity:0;transition:transform .5s cubic-bezier(.3,1.35,.5,1),width .5s cubic-bezier(.3,1.35,.5,1),opacity .3s}
+.ib{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1px solid var(--bd);background:var(--s1);color:var(--tx);cursor:pointer;transition:background .2s}.ib:hover{background:var(--s2)}
+.burger{display:none;position:relative;z-index:70;font-size:17px}
+#snowBtn{display:flex;align-items:center;gap:6px;min-height:40px;padding:0 4px;background:none;border:0;color:var(--mu);cursor:pointer}
+#snowBtn svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+#snowBtn b{position:relative;width:34px;height:20px;border-radius:99px;background:#2a3547;transition:background .3s}
+#snowBtn[aria-checked=true] b{background:var(--ice)}
+#snowBtn i{position:absolute;left:3px;top:3px;width:14px;height:14px;border-radius:99px;background:#fff;transition:transform .55s cubic-bezier(.5,2,.4,1),width .25s}
+#snowBtn[aria-checked=true] i{transform:translateX(14px)}
+#snowBtn:active i{width:22px}#snowBtn[aria-checked=true]:active i{transform:translateX(6px)}
+.sp{position:fixed;top:calc(80px + env(safe-area-inset-top,0px));right:max(16px,calc((100vw - 1160px)/2 + var(--pad)));width:min(420px,calc(100vw - 32px));padding:10px;border:1px solid var(--bd2);border-radius:20px;background:rgba(12,17,28,.94);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);box-shadow:var(--sh);opacity:0;visibility:hidden;transform:translateY(-8px) scale(.97);transform-origin:100% 0;transition:opacity .25s,transform .35s cubic-bezier(.3,1.3,.5,1),visibility 0s .35s}
+.sp.open{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .35s cubic-bezier(.3,1.3,.5,1)}
+.sp input{width:100%;margin:0 0 6px;padding:13px 16px;border:1px solid var(--bd);border-radius:12px;background:rgba(255,255,255,.04);color:var(--tx);font:16px var(--f)}
+.sp input:focus{outline:none;border-color:var(--ice)}
+#sl a,#sl p{display:block;margin:0;padding:11px 14px;border-radius:12px;font-weight:600;font-size:15px;color:#cdd8e6}
+#sl a:hover,#sl a:focus-visible{background:var(--s2);color:var(--tx)}#sl p{color:var(--mu);font-weight:400}
+/* portada */
+.hero{position:relative;overflow:hidden;padding:clamp(36px,6vw,80px) 0 clamp(48px,7vw,88px);text-align:center}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse 70% 60% at 50% 0,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse 70% 60% at 50% 0,#000 20%,transparent 75%)}
+.hero:after{content:"";position:absolute;left:50%;top:-240px;width:900px;max-width:140vw;height:520px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(125,211,252,.18),rgba(167,139,250,.1) 55%,transparent);pointer-events:none}
+.up{animation:up .8s var(--w,0s) cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(26px)}}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:7px 16px 7px 12px;border:1px solid var(--bd2);border-radius:99px;background:var(--s1);color:#cdd8e6;font-weight:600;font-size:14px}
+.badge:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--rose);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(251,113,133,.6)}70%,100%{box-shadow:0 0 0 10px transparent}}
+.hero h1{margin:26px auto 0;font-size:clamp(48px,10.5vw,132px);font-weight:800;letter-spacing:-.055em;line-height:.96}
+.hero h1 span{display:block}.hero h1 .g{width:fit-content;margin:0 auto;padding-bottom:.08em}
+.hook{max-width:56ch;margin:24px auto 0;color:#b8c5d6;font-size:clamp(17px,2vw,20px)}
+.row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:32px}
+.stage{position:relative;max-width:1080px;height:clamp(320px,50vw,540px);margin:clamp(40px,6vw,64px) auto 0;overflow:hidden;border:1px solid var(--bd2);border-radius:28px;background:linear-gradient(180deg,#0d1730,#0a1020 62%,#070b15);box-shadow:var(--sh),0 0 120px -30px rgba(125,211,252,.28)}
+.aur{position:absolute;border-radius:50%;filter:blur(40px);pointer-events:none}
+.a1{left:-8%;top:-30%;width:58%;height:90%;background:rgba(125,211,252,.3)}.a2{right:-10%;bottom:-20%;width:55%;height:80%;background:rgba(167,139,250,.28)}
+.orb{position:absolute;left:50%;top:48%;width:min(50%,380px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffa3b1,var(--red) 55%,#7a1230);box-shadow:0 0 140px 20px rgba(255,77,106,.32);transform:translate(-50%,-50%) translateY(var(--py,0px))}
+.mk{position:absolute;left:50%;bottom:-2%;height:84%;aspect-ratio:3/4;transform:translateX(-50%)}
+.eg{animation:glow 2.6s ease-in-out infinite}@keyframes glow{50%{opacity:.35}}
+.sky{position:absolute;left:0;bottom:-1px;width:100%;height:30%}
+.chip{position:absolute;display:flex;align-items:center;gap:10px;padding:10px 16px 10px 14px;border:1px solid rgba(255,255,255,.18);border-radius:16px;background:rgba(255,255,255,.08);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 12px 30px -10px rgba(0,0,0,.5);font-weight:600;font-size:14px;animation:float 6s ease-in-out infinite}
+.chip:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ice);box-shadow:0 0 12px var(--ice)}
+.c1{left:5%;top:12%}.c2{right:5%;bottom:26%;animation-delay:-2s}.c2:before{background:var(--rose);box-shadow:0 0 12px var(--rose)}
+.c3{right:7%;top:14%;animation-delay:-4s}.c3:before{content:"♥";width:auto;height:auto;background:none;box-shadow:none;color:var(--red)}
+@keyframes float{50%{transform:translateY(-10px)}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);max-width:1080px;margin:20px auto 0;border:1px solid var(--bd);border-radius:22px;background:var(--s1)}
+.stats div{padding:22px 14px;text-align:center;border-left:1px solid var(--bd)}.stats div:first-child{border:0}
+.stats b{display:block;font-size:clamp(28px,4vw,40px);font-weight:800;letter-spacing:-.04em;line-height:1.1}
+.stats span{color:var(--mu);font-size:14px}
+/* historia */
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(20px,4vw,48px);padding:clamp(24px,4vw,40px);margin-bottom:20px}
+.two p{margin:0;color:#b8c5d6}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.feat p{margin:8px 0 0;color:var(--mu);font-size:16px}
+/* versiones */
+.cards,.gg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:20px}
+.va{display:grid;place-items:center;height:156px;margin-bottom:24px;border:1px solid var(--bd);border-radius:18px}
+.va svg{width:70px;height:70px;stroke:#fff;stroke-width:1.6;opacity:.92}
+.v1{background:radial-gradient(circle at 30% 20%,rgba(125,211,252,.35),transparent 60%),linear-gradient(135deg,#12294d,#26226b)}
+.v2{background:radial-gradient(circle at 70% 20%,rgba(251,113,133,.35),transparent 60%),linear-gradient(135deg,#3a1a4a,#1d1a5c)}
+.ed{display:flex;flex-direction:column}.ed.on{border-color:rgba(251,113,133,.5)}
+.ed p{flex:1;margin:8px 0 22px;color:var(--mu)}
+.heart{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;min-height:52px;padding:0 6px 0 16px;border:1px solid var(--bd2);border-radius:99px;background:var(--s2);color:var(--tx);font:600 15px var(--f);cursor:pointer;transition:border-color .3s,background .3s}
+.heart:hover{border-color:rgba(255,255,255,.32)}
+.heart svg{width:28px;height:28px;overflow:visible}
+.ol{fill:none;stroke:#cdd8e6;stroke-width:1.6;transition:stroke .3s}
+.lq{fill:var(--red);transform:translateY(34px);transition:transform 1s cubic-bezier(.3,1.5,.5,1)}
+.wv{animation:wv 1.6s linear infinite}@keyframes wv{to{transform:translateX(-32px)}}
+.heart .n{display:inline-grid;place-items:center;min-width:52px;height:40px;margin-left:4px;padding:0 14px;border-radius:99px;background:rgba(255,255,255,.08);font-weight:700}
+.heart[aria-pressed=true]{border-color:rgba(255,77,106,.55);background:rgba(255,77,106,.1)}
+.heart[aria-pressed=true] .lq{transform:translateY(-2px)}.heart[aria-pressed=true] .ol{stroke:var(--red)}.heart[aria-pressed=true] .n{background:var(--red);color:#fff}
+.heart[aria-pressed=true] svg{animation:pop .5s}@keyframes pop{40%{transform:scale(1.28)}}.bump{animation:pop .4s}
+.score{max-width:640px;margin:20px auto 0;text-align:center}
+.tot{display:flex;justify-content:center;align-items:baseline;gap:10px;color:var(--mu);font-weight:500}
+.tot b{font-size:clamp(44px,8vw,68px);font-weight:800;letter-spacing:-.05em;line-height:1;color:var(--tx)}
+.vs{display:flex;height:10px;margin:20px 0 12px;overflow:hidden;border-radius:99px;background:rgba(255,255,255,.08)}
+#vl{width:50%;background:linear-gradient(90deg,#7dd3fc,#a78bfa);transition:width .8s cubic-bezier(.3,1.2,.5,1)}#vm{flex:1;background:linear-gradient(90deg,#a78bfa,#fb7185)}
+.lg{display:flex;justify-content:space-between;color:var(--mu);font-weight:600;font-size:15px}.lg b{color:var(--tx)}
+.note{min-height:20px;margin:14px 0 0;color:var(--mu);font-size:13.5px}
+/* juegos */
+.game{display:flex;flex-direction:column;padding:12px}
+.game .va{height:170px;margin:0}
+.game .bd{display:flex;flex-direction:column;flex:1;padding:22px 16px 16px}
+.game p{flex:1;margin:8px 0 18px;color:var(--mu)}
+.go{display:inline-flex;align-items:center;gap:8px;color:var(--ice);font-weight:700}
+.go:after{content:"→";transition:transform .3s}.game:hover .go:after{transform:translateX(5px)}
+.quiz{grid-column:1/-1}
+.opts{display:grid;gap:10px;max-width:640px}
+.opts button{padding:15px 18px;border:1px solid var(--bd);border-radius:14px;background:rgba(255,255,255,.04);color:var(--tx);font:600 16px var(--f);text-align:left;cursor:pointer;transition:border-color .2s,background .2s,transform .2s}
+.opts button:hover{border-color:var(--ice);background:var(--s2);transform:translateX(6px)}
+.qb{height:6px;margin-bottom:22px;overflow:hidden;border-radius:99px;background:rgba(255,255,255,.08)}.qb i{display:block;height:100%;border-radius:99px;background:var(--g);transition:width .4s}
+.res{margin:6px 0 12px;font-size:clamp(36px,8vw,64px);font-weight:800;letter-spacing:-.04em;line-height:1}
+/* capítulos: esqueleto que revela */
+.list{max-width:860px;margin:auto;overflow:hidden;border:1px solid var(--bd);border-radius:24px;background:var(--s1)}
+.ch{position:relative;display:grid;grid-template-columns:90px 1fr auto;gap:20px;align-items:center;padding:22px 28px;border-top:1px solid var(--bd)}.ch:first-child{border:0}
+.ch small{color:var(--ice);font-weight:700;font-size:14px}
+.ch p{margin:0;color:var(--mu);font-size:15px}
+.ch em{padding:4px 14px;border:1px solid var(--bd2);border-radius:99px;color:var(--mu);font-style:normal;font-weight:600;font-size:13px}
+.sk{display:none;position:absolute;inset:22px 28px;grid-template-columns:90px 1fr auto;gap:20px;align-items:center;pointer-events:none;transition:opacity .5s}
+.js .sk{display:grid}
+.sk i{height:14px;border-radius:8px;background:linear-gradient(90deg,rgba(255,255,255,.05) 25%,rgba(255,255,255,.16) 50%,rgba(255,255,255,.05) 75%);background-size:200% 100%;animation:sh 1.3s linear infinite}
+.sk i:nth-child(2){width:60%;height:26px}.sk i:nth-child(3){width:96px;height:28px;border-radius:99px}
+@keyframes sh{to{background-position:-200% 0}}
+.js .ch .c{opacity:0;filter:blur(8px);transition:opacity .7s,filter .7s}
+.ch.ok .sk{opacity:0}.ch.ok .c{opacity:1;filter:none}
+/* participa, equipo, preguntas */
+.join{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:20px}
+.disc{display:flex;flex-direction:column;justify-content:space-between;gap:24px;border-color:rgba(129,140,248,.4);background:radial-gradient(circle at 80% 0,rgba(129,140,248,.4),transparent 55%),linear-gradient(160deg,#1c1f5a,#0e1030)}
+.disc h3{font-size:clamp(26px,3.4vw,36px)}.disc p{margin:12px 0 0;color:#c9ceff}.dc{background:#fff;color:#1b1d5c}
+form{display:grid;gap:14px}
+label{color:#c7d2e2;font-weight:600;font-size:14px}
+input,textarea{width:100%;margin-top:7px;padding:14px 16px;border:1px solid var(--bd);border-radius:14px;background:rgba(255,255,255,.04);color:var(--tx);font:16px var(--f);transition:border-color .2s,box-shadow .2s}
+input:focus,textarea:focus{outline:none;border-color:var(--ice);box-shadow:0 0 0 4px rgba(125,211,252,.12)}
+textarea{min-height:130px;resize:vertical}
+.cnt{margin-top:-6px;color:var(--mu);font-size:13px;text-align:right}
+#msg{min-height:22px;margin:0;color:var(--ice);font-weight:600;font-size:14px}#msg a{text-decoration:underline}
+.send{position:relative;overflow:hidden;min-width:210px}
+.send:before{content:"";position:absolute;inset:0;background:rgba(125,211,252,.55);transform:scaleX(var(--p,0));transform-origin:0 50%}
+.send span{position:relative}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin:0}
+.role dt{margin-bottom:10px;color:var(--ice);font-weight:600;font-size:14px}
+.role dd{margin:0;font-size:20px;font-weight:700;letter-spacing:-.02em;line-height:1.25}
+.faq{display:grid;gap:12px;max-width:760px;margin:auto}
+details{padding:0 22px;border:1px solid var(--bd);border-radius:18px;background:var(--s1);transition:border-color .3s}details[open]{border-color:var(--bd2)}
+summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:62px;list-style:none;font-weight:600;font-size:17px;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";display:grid;place-items:center;flex:none;width:28px;height:28px;border-radius:50%;background:var(--s2);color:var(--ice);font-size:18px;transition:transform .3s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{max-width:62ch;margin:0;padding:0 0 20px;color:var(--mu)}
+/* pie */
+footer{padding:64px 0 40px;border-top:1px solid var(--bd);color:var(--mu);font-size:15px}
+.fg{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:32px}
+.fb p{max-width:34ch;margin:14px 0 0}
+.fh{margin:0 0 10px;color:var(--tx);font-weight:700;font-size:14px}
+.fc a,.fc button{display:block;padding:5px 0;background:none;border:0;color:var(--mu);font:inherit;text-align:left;cursor:pointer}.fc a:hover,.fc button:hover{color:var(--tx)}
+.fl{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:44px;padding-top:24px;border-top:1px solid var(--bd);font-size:14px}
+#top{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:70;opacity:0;pointer-events:none;transition:opacity .2s,background .2s}#top.show{opacity:1;pointer-events:auto}
+#toast{position:fixed;left:50%;bottom:calc(30px + env(safe-area-inset-bottom,0px));z-index:120;max-width:calc(100% - 40px);padding:14px 22px;border:1px solid var(--bd2);border-radius:16px;background:rgba(12,17,28,.95);box-shadow:var(--sh);font-size:15px;transform:translate(-50%,30px);opacity:0;pointer-events:none;transition:.35s}
+#toast.show{transform:translate(-50%,0);opacity:1}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}.js .rv.in{opacity:1;transform:none}
+@media(max-width:900px){
+ .nav{display:flex;justify-content:space-between}.nr .btn{display:none}.burger{display:grid}.brand{font-size:15px}
+ #tab{display:none}
+ nav{position:fixed;inset:0;z-index:65;flex-direction:column;justify-content:center;align-items:center;gap:6px;padding:0;border:0;border-radius:0;background:#05070d;font-size:30px;font-weight:800;letter-spacing:-.03em;clip-path:circle(0 at var(--bx,calc(100% - 44px)) var(--by,36px));visibility:hidden;transition:clip-path .7s cubic-bezier(.7,0,.2,1),visibility 0s .7s}
+ nav.open{clip-path:circle(150vmax at var(--bx) var(--by));visibility:visible;transition:clip-path .7s cubic-bezier(.7,0,.2,1),visibility 0s}
+ nav a{padding:6px 18px;color:var(--tx)}
+ .chip{padding:8px 12px;font-size:12.5px}.c3{display:none}
+ .fg{grid-template-columns:1fr 1fr}.fb{grid-column:1/-1}
+}
+@media(max-width:700px){
+ .row{flex-direction:column;align-items:stretch}.heart{width:100%;justify-content:center}
+ .stats{grid-template-columns:1fr 1fr}.stats div:nth-child(3){border-left:0}.stats div:nth-child(n+3){border-top:1px solid var(--bd)}
+ .ch,.sk{grid-template-columns:1fr;gap:6px}.ch{padding-inline:20px}.sk{inset-inline:20px}.sk i:nth-child(3){display:none}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="bar" aria-hidden="true"></div>
+<canvas id="snow" aria-hidden="true"></canvas>
+<button class="ib" id="top" type="button" aria-label="Volver arriba">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<header id="hd">
+ <div class="wrap nav">
+  <a class="brand" href="#inicio"><span class="logo"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#05070d" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9"/></svg></span>The Eternal Winter</a>
+  <nav id="nav" aria-label="Principal"><i id="tab" aria-hidden="true"></i><a href="#historia">Historia</a><a href="#versiones">Versiones</a><a href="#juegos">Juegos</a><a href="#participa">Participa</a><a href="#equipo">Equipo</a></nav>
+  <div class="nr">
+   <button class="ib" id="sb" type="button" aria-label="Buscar en la web" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+   <button id="snowBtn" type="button" role="switch" aria-checked="true" aria-label="Nieve" title="Nieve"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9"/></svg><b><i></i></b></button>
+   <a class="btn pri sm mag" href="https://discord.gg/4dNFCWZD4J" target="_blank" rel="noopener">Discord</a>
+   <button class="ib burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  </div>
+ </div>
+ <div class="sp" id="sp" role="search"><input id="si" type="search" placeholder="Buscar en la web…" aria-label="Buscar en la web" autocomplete="off"><div id="sl"></div></div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+ <div class="wrap">
+  <div class="badge up">Manga original en preparación</div>
+  <h1 class="up" style="--w:.08s"><span>The Eternal</span><span class="g">Winter</span></h1>
+  <p class="hook up" style="--w:.16s">San Petersburgo vive bajo una nieve que parece no tener final. Entre las aulas de una gran academia y el secreto de los mechas, Nova descubrirá que proteger una ciudad es mucho más complicado de lo que parece.</p>
+  <div class="row up" style="--w:.24s"><a class="btn pri mag" href="#versiones">Elige tu versión</a><a class="btn gl mag" href="https://discord.gg/4dNFCWZD4J" target="_blank" rel="noopener">Entrar al Discord</a></div>
+  <div class="stage up" style="--w:.32s" aria-hidden="true">
+   <i class="aur a1"></i><i class="aur a2"></i><div class="orb"></div>
+   <svg class="mk" viewBox="0 0 300 400"><g fill="#141d2c"><rect x="108" y="290" width="30" height="90" rx="6"/><rect x="162" y="290" width="30" height="90" rx="6"/><rect x="96" y="372" width="50" height="20" rx="5"/><rect x="154" y="372" width="50" height="20" rx="5"/></g><g fill="#ff4d6a"><rect x="104" y="318" width="38" height="16"/><rect x="158" y="318" width="38" height="16"/><rect x="84" y="240" width="26" height="50" rx="6"/><rect x="190" y="240" width="26" height="50" rx="6"/></g><polygon points="108,150 192,150 202,296 98,296" fill="#7b9db8"/><g fill="#54738d"><rect x="82" y="160" width="30" height="110" rx="9"/><rect x="188" y="160" width="30" height="110" rx="9"/></g><path d="M120 142a30 30 0 0 1 60 0z" fill="#9dbdd2"/><rect x="127" y="122" width="46" height="12" rx="4" fill="#7dd3fc" class="eg"/><rect x="132" y="142" width="36" height="12" rx="3" fill="#141d2c"/><circle cx="150" cy="210" r="18" fill="#141d2c"/><circle cx="150" cy="210" r="10" fill="#ff4d6a" class="eg"/></svg>
+   <svg class="sky" viewBox="0 0 1200 80" preserveAspectRatio="none"><path fill="#05070d" d="M0 80V52h60V38h30v14h50V30l14-20 14 20v22h40V40h60V22l20-14 20 14v30h50V36h40V4l4-4 4 4v32h40v16h70V34h50V20l16-14 16 14v14h46v18h60V42h70V26l12-20 12 20v16h60v10h80V38h50v14h70V40h50V30h40v22h40v28z"/></svg>
+   <span class="chip c1">Academia de San Petersburgo</span><span class="chip c2">Un mecha en secreto</span><span class="chip c3" id="c3" hidden><b id="c3n">0</b></span>
+  </div>
+  <div class="stats up" style="--w:.4s">
+   <div><b>2</b><span>versiones: Libro y Manga</span></div>
+   <div><b>2</b><span>juegos gratis</span></div>
+   <div><b>1</b><span>test de la Academia</span></div>
+   <div><b id="stT">–</b><span>corazones de lectores</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="historia">
+ <div class="wrap">
+  <div class="sh rv"><h2>El invierno no es lo único que esconde secretos.</h2><p class="lead">En San Petersburgo, la nieve nunca parece detenerse. Y bajo la rutina de la academia se oculta una realidad que pocos conocen.</p></div>
+  <div class="card two rv"><p>Nova llega a una etapa de su vida en la que tendrá que aprender, crecer y descubrir en quién puede confiar. Mientras se forma en la gran Academia de San Petersburgo, también aprenderá a pilotar mechas para proteger la ciudad en secreto.</p><p>Pero no todo será tan sencillo. Entre nuevas responsabilidades, decisiones difíciles y personas cuyas intenciones no siempre están claras, Nova tendrá que encontrar su propio camino.</p></div>
+  <div class="feat">
+   <div class="card rv"><div class="ico"><svg class="s" viewBox="0 0 24 24"><path d="M3 10 12 4l9 6-9 6-9-6z"/><path d="M7 12.5V17c0 1.2 2.2 2.5 5 2.5s5-1.3 5-2.5v-4.5"/></svg></div><h3>La Academia</h3><p>La gran Academia de San Petersburgo. El lugar donde Nova aprende, madura y empieza a descubrir que hay mucho más detrás de la vida cotidiana.</p></div>
+   <div class="card rv"><div class="ico"><svg class="s" viewBox="0 0 24 24"><rect x="6" y="7" width="12" height="10" rx="3"/><path d="M12 3v4M9 11h.01M15 11h.01M9 20v-3M15 20v-3"/></svg></div><h3>Los Mechas</h3><p>Máquinas que forman parte del secreto que rodea la protección de la ciudad. Nova tendrá que aprender a pilotarlas.</p></div>
+   <div class="card rv"><div class="ico"><svg class="s" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 11 18.7l1-1"/></svg></div><h3>Los vínculos</h3><p>La confianza no se consigue fácilmente. Nova deberá distinguir quién está a su lado y quién oculta algo.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="versiones">
+ <div class="wrap">
+  <div class="sh rv"><h2>Elige cómo leerlo.</h2><p class="lead">El manga saldrá en 2 versiones: una de Libro y otra de Manga. Toca el corazón de la que más te interese y suma tu voto.</p></div>
+  <div class="cards">
+   <article class="card ed rv"><div class="va v1"><svg class="s" viewBox="0 0 90 90" aria-hidden="true"><path d="M14 16h26c5 0 8 3 8 8v52c0-4-3-7-8-7H14zM76 16H50c-5 0-8 3-8 8v52c0-4 3-7 8-7h26z"/></svg></div><h3>Versión Libro</h3><p>La historia de Nova en formato libro, para leerla a tu ritmo.</p><button class="heart" type="button" data-v="libro" aria-pressed="false"></button></article>
+   <article class="card ed rv"><div class="va v2"><svg class="s" viewBox="0 0 90 90" aria-hidden="true"><rect x="12" y="12" width="66" height="66" rx="4"/><path d="M12 40h38M50 12v28M34 40v38M56 56h22"/></svg></div><h3>Versión Manga</h3><p>La historia de Nova en viñetas, con mechas, nieve y mucha acción.</p><button class="heart" type="button" data-v="manga" aria-pressed="false"></button></article>
+  </div>
+  <div class="card score rv" aria-live="polite">
+   <div class="tot"><b id="tot">–</b><span>corazones en total</span></div>
+   <div class="vs" aria-hidden="true"><i id="vl"></i><i id="vm"></i></div>
+   <div class="lg"><span>Libro <b id="pl">–</b></span><span>Manga <b id="pm">–</b></span></div>
+   <p class="note" id="vsn">Cada persona suma un solo corazón por versión, con un identificador anónimo.</p>
+  </div>
+ </div>
+</section>
+
+<section id="juegos">
+ <div class="wrap">
+  <div class="sh rv"><h2>Juega mientras esperas.</h2><p class="lead">Dos juegos gratis y un test para saber qué serías en la Academia. Se juegan desde el móvil o el ordenador.</p></div>
+  <div class="gg">
+   <a class="card game rv" href="https://energysp-code.github.io/GAME1/" target="_blank" rel="noopener"><div class="va v1"><svg class="s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9M9 4.5l3 2.5 3-2.5M9 19.5l3-2.5 3 2.5"/></svg></div><div class="bd"><span class="tag">RPG de 4 escenarios</span><h3>Misterios bajo la nieve</h3><p>Controla a Kosky por la Academia, la calle, un sótano prohibido… y repara un mecha con una combinación de teclas.</p><span class="go">Jugar ahora</span></div></a>
+   <a class="card game rv" href="https://energysp-code.github.io/GAME2/" target="_blank" rel="noopener"><div class="va v2"><svg class="s" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="7" width="12" height="10" rx="3"/><path d="M12 3v4M9 11h.01M15 11h.01M9 20v-3M15 20v-3"/></svg></div><div class="bd"><span class="tag">Creador 2D</span><h3>Crea tu propio mecha</h3><p>Elige cúpula, brazos, armas, piernas y colores. Hazle una foto y envíasela al equipo.</p><span class="go">Crear mi mecha</span></div></a>
+   <div class="card quiz rv"><span class="tag">Test</span><h3 style="margin-bottom:20px">¿Qué serías en la Academia?</h3><div id="quiz" aria-live="polite"></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="capitulos">
+ <div class="wrap">
+  <div class="sh rv"><h2>Los capítulos</h2><p class="lead">La historia está en preparación. Aquí anunciaremos los capítulos cuando estén listos. Los títulos son provisionales.</p></div>
+  <div class="list">
+   <div class="ch"><div class="sk"><i></i><i></i><i></i></div><small class="c">Cap. 1</small><div class="c"><h3>Prólogo</h3><p>El comienzo de una historia bajo la nieve.</p></div><em class="c">Próximamente</em></div>
+   <div class="ch"><div class="sk"><i></i><i></i><i></i></div><small class="c">Cap. 2</small><div class="c"><h3>En preparación</h3><p>Más información cuando se anuncie el capítulo.</p></div><em class="c">Próximamente</em></div>
+   <div class="ch"><div class="sk"><i></i><i></i><i></i></div><small class="c">Cap. 3</small><div class="c"><h3>En preparación</h3><p>El archivo se actualizará con futuras publicaciones.</p></div><em class="c">Próximamente</em></div>
+  </div>
+ </div>
+</section>
+
+<section id="participa">
+ <div class="wrap">
+  <div class="sh rv"><h2>Forma parte de la historia.</h2><p class="lead">Habla con otros lectores en el Discord o envíanos tu idea: un personaje, un mecha, una escena.</p></div>
+  <div class="join">
+   <aside class="card disc rv"><div><h3>Discord</h3><p>Sigue las novedades y comenta cada capítulo en el servidor de la comunidad.</p></div><div><a class="btn dc mag" href="https://discord.gg/4dNFCWZD4J" target="_blank" rel="noopener">Unirme al servidor</a></div></aside>
+   <form class="card rv" id="form">
+    <div><label for="email">Tu correo electrónico</label><input id="email" name="email" type="email" required autocomplete="email" placeholder="nombre@ejemplo.com"></div>
+    <div><label for="idea">Tu idea</label><textarea id="idea" name="idea" required minlength="10" maxlength="1000" placeholder="Escribe aquí tu idea…"></textarea></div>
+    <div class="cnt" id="cnt">0 / 1000</div>
+    <p id="msg" role="status" aria-live="polite"></p>
+    <div><button class="btn pri send" type="submit" id="send"><span>Enviar idea</span></button></div>
+    <p class="note">Al enviar se abrirá tu app de correo con la idea lista para mandarla a Yeremi22011@Gmail.com. Solo usamos tu correo para responderte.</p>
+   </form>
+  </div>
+ </div>
+</section>
+
+<section id="equipo">
+ <div class="wrap">
+  <div class="sh rv"><h2>El equipo</h2><p class="lead">Las personas detrás del proyecto.</p></div>
+  <dl class="team">
+   <div class="card role rv"><dt>Creadores</dt><dd>Yeremi y Giovanni</dd></div>
+   <div class="card role rv"><dt>Guionista</dt><dd>Jesús</dd></div>
+   <div class="card role rv"><dt>Ilustradores</dt><dd>Yeremi y Natalia</dd></div>
+   <div class="card role rv"><dt>Consejeros</dt><dd>Cristian, Gabriel y Adrián</dd></div>
+  </dl>
+ </div>
+</section>
+
+<section id="faq">
+ <div class="wrap">
+  <div class="sh rv"><h2>Preguntas</h2></div>
+  <div class="faq rv">
+   <details><summary>¿En qué formatos saldrá?</summary><p>El manga saldrá en 2 versiones: una versión de Libro y otra versión de Manga.</p></details>
+   <details><summary>¿Cómo envío una idea?</summary><p>Rellena el formulario con tu correo y tu idea, y envíala desde tu app de correo. Te respondemos si la usamos.</p></details>
+   <details><summary>¿Cuándo salen los capítulos?</summary><p>Todavía no hay fecha. Entra al Discord y te enterarás el mismo día que se publiquen.</p></details>
+   <details><summary>¿Qué hacéis con mi correo?</summary><p>Solo lo usamos para responder a tu idea. No lo compartimos con nadie.</p></details>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fg">
+   <div class="fb"><a class="brand" href="#inicio"><span class="logo"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#05070d" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9"/></svg></span>The Eternal Winter</a><p>Un manga de mechas, secretos y una ciudad bajo un invierno interminable.</p></div>
+   <div class="fc"><p class="fh">Explorar</p><a href="#historia">Historia</a><a href="#versiones">Versiones</a><a href="#capitulos">Capítulos</a><a href="#equipo">Equipo</a></div>
+   <div class="fc"><p class="fh">Comunidad</p><a href="https://discord.gg/4dNFCWZD4J" target="_blank" rel="noopener">Discord</a><a href="https://energysp-code.github.io/GAME1/" target="_blank" rel="noopener">RPG: Misterios bajo la nieve</a><a href="https://energysp-code.github.io/GAME2/" target="_blank" rel="noopener">Crea tu mecha</a></div>
+   <div class="fc"><p class="fh">Contacto</p><a href="mailto:Yeremi22011@Gmail.com">Yeremi22011@Gmail.com</a><a href="#participa">Enviar una idea</a><button type="button" id="share">Compartir la web</button></div>
+  </div>
+  <div class="fl"><span>© <span id="y"></span> The Eternal Winter. Hecho por Yeremi, Giovanni y Kira.</span><span>Solo usamos tu correo para responder a tus ideas.</span></div>
+ </div>
+</footer>
+
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('show'),3200)}
+$('#y').textContent=new Date().getFullYear();
+
+/* cabecera: menú desde el botón, pestaña deslizante y buscador */
+const hd=$('#hd'),bar=$('#bar'),nv=$('#nav'),bg=$('#burger'),tab=$('#tab'),links=$$('#nav a'),sp=$('#sp'),si=$('#si'),sl=$('#sl'),sb=$('#sb'),stage=$('.stage');let ly=0;
+bg.onclick=()=>{const o=!nv.classList.contains('open');if(o){const r=bg.getBoundingClientRect();nv.style.setProperty('--bx',r.left+r.width/2+'px');nv.style.setProperty('--by',r.top+r.height/2+'px')}nv.classList.toggle('open',o);bg.setAttribute('aria-expanded',o);bg.textContent=o?'✕':'☰';document.body.style.overflow=o?'hidden':''};
+links.forEach(a=>a.addEventListener('click',()=>nv.classList.contains('open')&&bg.click()));
+const cur=()=>$('#nav a[aria-current=true]');
+function mv(a){tab.style.opacity=a?1:0;if(a){tab.style.width=a.offsetWidth+'px';tab.style.transform='translateX('+a.offsetLeft+'px)'}}
+links.forEach(a=>a.addEventListener('pointerenter',()=>mv(a)));nv.addEventListener('pointerleave',()=>mv(cur()));addEventListener('resize',()=>mv(cur()));
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.setAttribute('aria-current',String(a.getAttribute('href')==='#'+e.target.id)));mv(cur())}}),{rootMargin:'-45% 0px -50% 0px'});
+$$('main section[id]').forEach(s=>spy.observe(s));
+const IDX=[['Historia','#historia','nova academia mechas secreto san petersburgo nieve'],['Versiones y corazones','#versiones','libro manga corazon votar me interesa contador'],['Juegos y test','#juegos','rpg kosky mecha crear test academia jugar'],['Capítulos','#capitulos','prologo proximamente leer'],['Participa y Discord','#participa','discord idea correo comunidad'],['Equipo','#equipo','creadores guionista ilustradores consejeros'],['Preguntas frecuentes','#faq','formatos ideas correo capitulos']];
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function sres(){const q=norm(si.value.trim()),r=IDX.filter(x=>!q||norm(x[0]+' '+x[2]).includes(q));
+  sl.replaceChildren(...r.map(x=>{const a=document.createElement('a');a.href=x[1];a.textContent=x[0];a.onclick=()=>stog(false);return a}));
+  if(!r.length){const p=document.createElement('p');p.textContent='Sin resultados';sl.append(p)}}
+function stog(o){sp.classList.toggle('open',o);sb.setAttribute('aria-expanded',o);if(o){si.value='';sres();setTimeout(()=>si.focus(),60)}}
+sb.onclick=()=>stog(!sp.classList.contains('open'));si.oninput=sres;
+si.onkeydown=e=>{if(e.key==='Enter'){const a=$('a',sl);if(a)a.click()}};
+addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();stog(true)}if(e.key==='Escape'){stog(false);if(nv.classList.contains('open'))bg.click()}});
+addEventListener('pointerdown',e=>{if(!e.target.closest('#sp,#sb'))stog(false)});
+addEventListener('scroll',()=>{const y=scrollY,m=document.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(m>0?y/m:0)+')';hd.classList.toggle('sc',y>10);hd.classList.toggle('away',y>ly&&y>400&&!nv.classList.contains('open')&&!sp.classList.contains('open'));ly=y;$('#top').classList.toggle('show',y>600);if(!rm&&y<900)stage.style.setProperty('--py',y*.08+'px')},{passive:true});
+$('#top').onclick=()=>scrollTo({top:0,behavior:rm?'auto':'smooth'});
+
+/* botón magnético y tarjetas con luz que sigue al cursor */
+if(matchMedia('(hover:hover)').matches&&!rm)$$('.mag').forEach(el=>{el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();el.style.transform='translate('+(e.clientX-r.left-r.width/2)*.25+'px,'+(e.clientY-r.top-r.height/2)*.35+'px)'});el.addEventListener('pointerleave',()=>el.style.transform='')});
+addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.card');if(c){const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')}},{passive:true});
+
+/* animaciones de entrada */
+const rvo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const el=e.target;el.classList.add('in');rvo.unobserve(el);setTimeout(()=>{el.classList.remove('rv','in');el.style.transitionDelay=''},1200)}}),{threshold:.12});
+$$('.rv').forEach(el=>{el.style.transitionDelay=[...el.parentElement.children].filter(c=>c.classList.contains('rv')).indexOf(el)*80+'ms';rvo.observe(el)});
+
+/* esqueleto que revela los capítulos */
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const i=$$('.ch').indexOf(e.target);setTimeout(()=>e.target.classList.add('ok'),rm?0:900+i*450);cio.unobserve(e.target)}}),{threshold:.6});
+$$('.ch').forEach(c=>cio.observe(c));
+
+/* corazones: contador compartido si la página tiene base de datos; si no, solo en este dispositivo */
+const KEY='ew_hearts',VS=['libro','manga'],H='M16 28S3 20 3 11a6.5 6.5 0 0 1 13-2 6.5 6.5 0 0 1 13 2c0 9-13 17-13 17z';
+let mine={libro:0,manga:0},tot=null,db=null,uid=null,noW=false;
+try{const s=JSON.parse(localStorage.getItem(KEY)||'{}');VS.forEach(v=>mine[v]=s[v]?1:0)}catch{}
+const fmt=n=>n==null?'–':n.toLocaleString('es');
+const note=t=>{$('#vsn').textContent=t};
+function paint(){
+  VS.forEach(v=>{const b=$('.heart[data-v='+v+']'),n=$('.n',b),t=fmt(tot?tot[v]:null);
+    b.setAttribute('aria-pressed',!!mine[v]);b.closest('.ed').classList.toggle('on',!!mine[v]);
+    if(n.textContent!==t){n.textContent=t;n.classList.remove('bump');void n.offsetWidth;n.classList.add('bump')}});
+  const all=tot?tot.libro+tot.manga:null,pl=all?Math.round(tot.libro/all*100):null,A=fmt(all);
+  ['#tot','#stT','#c3n'].forEach(s=>$(s).textContent=A);
+  $('#pl').textContent=all?pl+'%':'–';$('#pm').textContent=all?100-pl+'%':'–';
+  $('#vl').style.width=(all?pl:50)+'%';$('#c3').hidden=!all;
+}
+async function save(){
+  if(!db||!uid||noW)return;
+  try{await db.doc('hearts/'+uid).set({libro:mine.libro,manga:mine.manga})}
+  catch{noW=true;note('Tu corazón se guarda en este dispositivo, pero no puede sumar al contador global con tu nivel de acceso.')}
+}
+$$('.heart').forEach((b,i)=>{
+  b.innerHTML='<svg viewBox="0 0 32 32" aria-hidden="true"><defs><clipPath id="hc'+i+'"><path d="'+H+'"/></clipPath></defs><g clip-path="url(#hc'+i+')"><g class="lq"><g class="wv"><path d="M0 6q8-6 16 0t16 0 16 0 16 0V40H0z"/></g></g></g><path class="ol" d="'+H+'"/></svg><span>Me interesa</span><b class="n">–</b>';
+  b.onclick=()=>{const v=b.dataset.v;mine[v]=mine[v]?0:1;try{localStorage.setItem(KEY,JSON.stringify(mine))}catch{}paint();save()}
+});
+paint();
+(async()=>{
+  if(!window.claude||!claude.use)return;
+  try{
+    const user=await claude.use('user');uid=user?await user.id():null;
+    if(user&&user.can){try{if(await user.can('data.write')===false)noW=true}catch{}}
+    db=await claude.use('db');
+    if(!db||!uid){note('El contador global no está disponible en esta vista. Tu corazón se guarda en este dispositivo.');return}
+    if(noW)note('Puedes ver el contador global. Tu corazón se guarda en este dispositivo.');
+    let first=true;const t=setTimeout(()=>note('El contador global no está disponible ahora mismo.'),10000);
+    db.collection('hearts').onSnapshot(s=>{
+      clearTimeout(t);const c={libro:0,manga:0};let me=null;
+      s.docs.forEach(d=>{const x=d.data()||{};if(x.libro)c.libro++;if(x.manga)c.manga++;if(d.id===uid)me=x});
+      if(first){first=false;if(me){mine.libro=me.libro?1:0;mine.manga=me.manga?1:0;try{localStorage.setItem(KEY,JSON.stringify(mine))}catch{}}else if(mine.libro||mine.manga)save()}
+      tot=c;paint();
+    },()=>{clearTimeout(t);note('El contador global no está disponible ahora mismo.')});
+  }catch{}
+})();
+
+/* test */
+const Q=[{q:'Suena la alarma de la Academia. ¿Qué haces?',a:['Salgo el primero','Estudio el plano de la ciudad','Voy a proteger a los demás']},{q:'¿Qué valoras más en un aliado?',a:['Valentía','Inteligencia','Lealtad']},{q:'¿Cómo es tu invierno ideal?',a:['Nevada fuerte y mucha acción','Chimenea, té y estrategia','Rodeado de mi gente']}];
+const RS=[['Piloto de élite','Actúas antes de pensar, y a veces eso salva ciudades.'],['Estratega','Ves todo el tablero antes de mover una sola pieza.'],['Guardián','Tu lealtad es el escudo de todo el equipo.']];
+let qi=0,sc=[0,0,0];
+async function shareIt(text){const d={title:'The Eternal Winter',text,url:location.href};try{if(navigator.share)await navigator.share(d);else{await navigator.clipboard.writeText(text+' '+location.href);toast('¡Copiado al portapapeles!')}}catch{}}
+function quiz(){
+  const box=$('#quiz');box.replaceChildren();
+  if(qi<Q.length){
+    box.innerHTML='<div class="qb"><i style="width:'+qi/Q.length*100+'%"></i></div><p class="tag">Pregunta '+(qi+1)+' de '+Q.length+'</p>';
+    const h=document.createElement('p');h.style.cssText='font-size:20px;font-weight:600;margin:0 0 16px';h.textContent=Q[qi].q;const o=document.createElement('div');o.className='opts';
+    Q[qi].a.forEach((t,i)=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=()=>{sc[i]++;qi++;quiz()};o.append(b)});
+    box.append(h,o);
+  }else{
+    const r=RS[sc.indexOf(Math.max(...sc))];
+    box.innerHTML='<div class="qb"><i style="width:100%"></i></div><p class="tag">Tu resultado</p><div class="res g"></div><p style="color:var(--mu);margin:0"></p><div class="row" style="justify-content:flex-start"></div>';
+    $('.res',box).textContent=r[0];$('p:not(.tag)',box).textContent=r[1];
+    const s=document.createElement('button');s.className='btn pri';s.type='button';s.textContent='Compartir';s.onclick=()=>shareIt('En The Eternal Winter yo sería: '+r[0]+'. ¿Y tú?');
+    const re=document.createElement('button');re.className='btn gl';re.type='button';re.textContent='Repetir';re.onclick=()=>{qi=0;sc=[0,0,0];quiz()};
+    $('.row',box).append(s,re);
+  }
+}
+quiz();
+$('#share').onclick=()=>shareIt('Un manga de mechas, secretos y una ciudad bajo la nieve. Saldrá en versión Libro y versión Manga.');
+
+/* formulario: botón que se convierte en progreso y abre el correo */
+const TO='Yeremi22011@Gmail.com',form=$('#form'),msg=$('#msg'),send=$('#send'),lb=$('span',send);
+$('#idea').oninput=e=>{$('#cnt').textContent=e.target.value.length+' / 1000'};
+form.onsubmit=e=>{
+  e.preventDefault();if(send.dataset.busy)return;send.dataset.busy=1;lb.textContent='Preparando…';
+  const t0=performance.now(),dur=rm?1:1400;
+  (function st(t){const p=Math.min(1,(t-t0)/dur);send.style.setProperty('--p',p);if(p<1){requestAnimationFrame(st);return}
+    lb.textContent='¡Lista! ✓';
+    const a=document.createElement('a');a.href='mailto:'+TO+'?subject='+encodeURIComponent('Nueva idea para The Eternal Winter')+'&body='+encodeURIComponent('Mi correo: '+form.email.value+'\n\n'+form.idea.value);a.target='_blank';a.rel='noopener';a.textContent='Abrir mi app de correo';
+    msg.replaceChildren('Si no se abre sola: ',a);a.click();toast('¡Gracias por aportar!');
+    setTimeout(()=>{lb.textContent='Enviar idea';send.style.setProperty('--p',0);delete send.dataset.busy},2600)
+  })(t0);
+};
+
+/* nieve + interruptor elástico */
+(()=>{
+  const c=$('#snow'),x=c.getContext('2d'),b=$('#snowBtn');let w,h,f=[],on=!rm,run=false;
+  const sync=()=>b.setAttribute('aria-checked',on);
+  function size(){w=c.width=innerWidth;h=c.height=innerHeight;f=Array.from({length:Math.min(w<860?50:110,w/9|0)},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*2.2+.6,v:Math.random()*.8+.4,d:Math.random()*6.28}))}
+  function tick(){x.clearRect(0,0,w,h);if(!on){run=false;return}x.fillStyle='rgba(213,243,255,.7)';f.forEach(p=>{p.y+=p.v;p.d+=.01;p.x+=Math.sin(p.d)*.4;if(p.y>h){p.y=-5;p.x=Math.random()*w}x.beginPath();x.arc(p.x,p.y,p.r,0,6.283);x.fill()});requestAnimationFrame(tick)}
+  const start=()=>{if(on&&!run){run=true;tick()}};
+  b.onclick=()=>{on=!on;sync();start()};addEventListener('resize',size);size();sync();start();
+})();
+</script>
+</body>
+</html>
